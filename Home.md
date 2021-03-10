@@ -1,4 +1,6 @@
 # SchulmoodleJena Tools
 Willkommen beim SchulmoodleJena-Tools Wiki!
 
-## [Installation](Installation)
+## Inhaltsverzeichnis
+- [Installation](Installation)
+- [Funktionen](Funktionen)
