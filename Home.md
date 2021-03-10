@@ -1,1 +1,1 @@
-Welcome to the SchulmoodleJena-Tools wiki!
+Willkommen beim SchulmoodleJena-Tools Wiki!
