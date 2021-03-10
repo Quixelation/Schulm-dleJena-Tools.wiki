@@ -12,5 +12,5 @@ Eine Anleitung zum Herunterladen finden Sie [HIER](Installation).
 
 ## Wer hat das programmiert?
 Das Tools wurde von 2 Schülern des Angergymnasiums entwickelt, die das Tool auch selbst benutzen:
-- Robert Stündl (Programmierer)
+- [Robert Stündl](https://robertstuendl.com) (Programmierer)
 - Clemens Grätz (Tester)
