@@ -1,6 +1,7 @@
 ## Änderungen ansehen
   Anzahl der Änderungen (auf dem Dashboard) auf Knopfdruck sehen.
 
+## Dashboard
   - **Kürzere Kursnamen**<br>
     Kann Kursnamen wie `Chemie Klasse 7/F Mustermann Angergymnasium` in `Chemie` umwandeln, sodass diese einfacher zu finden sind. Der kürzere Name wird vorher durch den Benutzer bestimmt.
 
