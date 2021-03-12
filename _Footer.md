@@ -1,0 +1,1 @@
+Dieses Wiki bezieht sich immer auf die neueste, auf GitHub verfügbare, Version:<br>![GitHub manifest version (path)](https://img.shields.io/github/manifest-json/v/Quixelation/SchulmoodleJena-Tools?filename=dist%2Fmanifest.json&style=for-the-badge)
