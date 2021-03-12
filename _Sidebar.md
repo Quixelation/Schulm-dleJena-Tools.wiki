@@ -4,5 +4,9 @@
 
 * [Start](Home)
 * [Einführung](Einführung)
-* [Funktionen](Funktionen)
 * [Installation](Installation)
+---
+* [Funktionen](Funktionen)
+   * [Downloader](Downloader)
+   * [Go-To-Dashboard](Go-To-Dashboard)
+* [Funktionen steuern (Pop-Up)](ThePopup)
