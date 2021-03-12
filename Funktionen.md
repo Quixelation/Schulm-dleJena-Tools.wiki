@@ -35,10 +35,10 @@
   - ### **Nicht verfügbare Themen verbergen**<br>
     Moodle zeigt Themen, welche "Nicht Verfügbar" sind, trotzdem an. Der Benutzer kann diese nun ausblenden. Diese Funktion blendet alle Themen, welche von Moodle die `hidden`-klasse zugeordnet bekommen haben, aus.
 
-## Downloads
+## [Downloads](Downloader)
   **PDF-Dateien** werden nun **automatisch heruntergeladen**, sobald der Benutzer diese auf Moodle öffnet.
 
-## Go-To-Dashboard
+## [Go-To-Dashboard](Go-To-Dashboard)
 
   Es gibt nun mehr Buttons/Links, welche zum Dashboard führen:
 
