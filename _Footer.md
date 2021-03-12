@@ -1,8 +1,8 @@
 **Fehler gefunden? / Unverständlich erklärt?**<br>
 Melden Sie sich bitte bei [robert.st.stuendl@gmail.com](mailto:robert.st.stuendl@gmail.com) oder [erstellen Sie bitte ein Issue](https://github.com/Quixelation/SchulmoodleJena-Tools/issues/new) in diesem Repository.
 
-**Nicht verstanden?**<br>
-Sie können mich jederzeit unter [robert.st.stuendl@gmail.com](mailto:robert.st.stuendl@gmail.com) erreichen und ich helfe Ihnen gerne weiter.
+**Weitere Fragen?**<br>
+Sie können mich jederzeit unter [robert.st.stuendl@gmail.com](mailto:robert.st.stuendl@gmail.com) erreichen und ich helfe Ihnen gern weiter.
 
 ---
 
