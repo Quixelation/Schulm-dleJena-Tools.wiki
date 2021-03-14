@@ -1,9 +1,9 @@
-# SchulmoodleJena Tools
+# Schulm**dleJena Tools
 ## Was ist das?
-Die SchulmoodleJena Tools sind eine Erweiterung für ihren Browser.
+Die Schulm**dleJena Tools sind eine Erweiterung für ihren Browser.
 
 ## Was bringt mir das?
-- Sie können das Jenaer Schulmoodle schneller und effizienter benutzen.
+- Sie können das Moodle™ System der Jenaer Schulen schneller und effizienter benutzen.
 - Sie können Dateien automatisch beim Öffnen herunterladen.
 > Alle coolen Funktionen finden Sie [HIER](Funktionen).
 
