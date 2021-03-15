@@ -1,5 +1,5 @@
-# SchulmoodleJena Tools
-Willkommen beim SchulmoodleJena-Tools Wiki!
+# Schulm**dleJena Tools
+Willkommen beim Schulm**dleJena-Tools Wiki!
 
 
 ### [Einführung](Einführung)
