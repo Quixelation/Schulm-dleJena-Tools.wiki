@@ -1,4 +1,4 @@
-**Mit dem Popup könne Sie alle Einstellungen und Funktionen der Erweiterung steuern.**
+**Mit dem Popup können Sie alle Einstellungen und Funktionen der Erweiterung steuern.**
 
 # Popup öffnen
 ![Popup öffnen Anleitung](https://github.com/Quixelation/SchulmoodleJena-Tools/blob/master/assets/Wiki/Popup/Popup%20%C3%B6ffnen.png)
